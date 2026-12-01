@@ -1,51 +1,19 @@
-# 👋 Hi there, I’m Vanessa Arias Casillas!
+# Hi, I'm Vanessa Arias Casillas
 
-🎓 **Senior Professor of Practice | Program Coordinator | GIS Specialist | Researcher**  
-💻 **Quantitative & Computing Lab (QCL) · SoCal Earth · CIAM**  
-🗺️ **GIS & Info Systems Enthusiast | Craft Lover | Systems Thinker**
+I'm a GIS specialist and educator based in the Inland Empire. I work at the Claremont Colleges as Program Coordinator for Claremont McKenna College's Quantitative and Computing Lab and as a GIS specialist for SoCal Earth at Pitzer College and CMC's Data Science Capstone, and I teach graduate courses as a Senior Professor of Practice at the California Institute of Advanced Management.
 
----
+My passion has always been helping people understand how data, technology, and information systems can be used to solve real-world problems. I enjoy taking complex or disorganized processes and turning them into systems that are easier to understand, maintain, and improve.
 
-## 🔍 About Me
+**What I'm working on**
+- Organizing GIS layers and metadata for the SoCal Earth geospatial data hub, and automating quality checks with Python and ArcGIS Notebooks
+- Workshops, documentation, and research computing support at the Quantitative and Computing Lab
+- Teaching information systems, databases, and data visualization
+- Research in GIS and climate suitability (my dissertation on growing coffee in Southern California), UAV photogrammetry for mapping soil pH (2025), and coastal habitats (2026)
 
-I’m a multi-passionate academic and tech strategist working at the crossroads of spatial data, research, and student development. When I’m not running programs at QCL, building GIS data workflows for SoCal Earth, or teaching graduate data analytics courses, you’ll find me exploring maps, organizing digital systems, or crafting something by hand.
+**Tools I use most:** ArcGIS Pro, ArcGIS Online, Python, SQL, R, Excel, Power BI
 
-- 🧠 I’m interested in: GIS, spatial data storytelling, information systems, digital organization  
-- 🌱 Currently learning: Streamlined research workflows, sustainable task management, and data visualization  
-- 🛠️ Tools I use: ArcGIS • QGIS • Python • HTML/CSS • Git • Canva • Excel • Adobe  
-- ✍🏽 Sometimes I write about: tech in education, spatial thinking, and research strategies
+Outside of work, I love video games, time with my family, exploring local food, and making things by hand.
 
----
+[Website](https://vanessaariascasillas.github.io/) · [LinkedIn](https://www.linkedin.com/in/vanessaariascasillas/) · [ORCID](https://orcid.org/0009-0001-4254-2380) · [Email](mailto:vancasillas7495@gmail.com)
 
-## 🔧 Projects in Progress
-
-- 🌍 **GIS for Everyday Use**: Building spatial awareness through hands-on workshops  
-- 📊 **QCL Toolkit**: Plug-and-play resources for student learning and technical growth  
-- 📝 **Dissertation to Papers**: Turning research into publications, most recently on UAV photogrammetry (2025) and geospatial analysis of coastal habitats (2026)  
-
----
-
-## 📌 My Recent Focus
-
-- 🗺️ Geospatial data hubs, metadata, and dashboard design for environmental research (SoCal Earth)
-- 🖥️ Research computing: NSF Campus Champions governance and the SoCal Research Computing & Data Alliance
-- 🎓 Teaching graduate courses in information systems, databases, and data visualization
-- 🤝 GIS Track Co-Chair, Global Interdisciplinary Green Cities Conference
-
----
-
-## 📫 Let’s Connect!
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/vanessaariascasillas/)  
-- 📧 Email: [vancasillas7495@gmail.com](mailto:vancasillas7495@gmail.com)  
-- 🌐 [https://vanessaariascasillas.github.io/](https://vanessaariascasillas.github.io/)
-
----
-
-> “Do your work, but do it your way.” — Me, still living by it.
-
----
-
-![Profile Views](https://komarev.com/ghpvc/?username=vanessaariascasillas&style=flat-square)
-
-
+> "Do your work, but do it your way."
